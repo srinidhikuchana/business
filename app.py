@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title='Reel Promotion', page_icon='🎬', layout='wide')
 # Replace with your published Google Form responder URL.
-FORM_URL = ''
+FORM_URL = 'https://forms.gle/L5jPfg2AGiyVi9HR9'
 # Optional: replace with the entry ID of the package question from a prefilled form link.
 PACKAGE_ENTRY = ''
 from urllib.parse import urlencode
